@@ -1,0 +1,9 @@
+*.vdi
+*.vbox
+*.vbox-prev
+*.sav
+*.iso
+*.exe
+*.msi
+*.log
+/evidence/
